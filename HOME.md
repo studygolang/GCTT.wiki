@@ -1,4 +1,4 @@
-GCTT (Go Chinese Traslation Team) 是 Go中文网（https://studygolang.com) 翻译组，负责从国外优秀媒体翻译 Go 相关的技术、教程、资讯、杂文等内容。
+GCTT (Go Chinese Translation Team) 是 Go中文网（https://studygolang.com) 翻译组，负责从国外优秀媒体翻译 Go 相关的技术、教程、资讯、杂文等内容。
 
 本项目的主页是： https://studygolang.com/gctt ，存放有 GCTT 相关的介绍和成绩、动态。
 
